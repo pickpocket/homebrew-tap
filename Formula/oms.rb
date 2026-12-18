@@ -1,19 +1,19 @@
 class Oms < Formula
   desc "Coding agent with the IDE wired in"
   homepage "https://github.com/pickpocket/oh-my-soup"
-  version "18.20.11"
+  version "19.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/pickpocket/oh-my-soup/releases/download/v#{version}/oms-darwin-arm64",
           using: :nounzip
-      sha256 "544e9721a4073a0831d09bcd8cda08bd7a4e6aaec3bec5861847617e423ccaf6"
+      sha256 "94c614d38a17a0d20a97eff7f1d849b3ca3f1a6c4846f1236c82fa3005ed534b"
     end
     on_intel do
       url "https://github.com/pickpocket/oh-my-soup/releases/download/v#{version}/oms-darwin-x64",
           using: :nounzip
-      sha256 "f749951ab10ca1d96a424c019baf2a00785ac3e69f7d459323b3a2993461f8e8"
+      sha256 "c3b73f8acee6637a7e9848ec566e405b6c5eadd9b06225236a26d7d96a3f9ee4"
     end
   end
 
@@ -21,12 +21,12 @@ class Oms < Formula
     on_arm do
       url "https://github.com/pickpocket/oh-my-soup/releases/download/v#{version}/oms-linux-arm64",
           using: :nounzip
-      sha256 "bf27df028f60723a2fb813baf4e4121133ef901bddeb8e0b37238704754df291"
+      sha256 "c13555cb49cd2bcdbfde4f3acd54b44751a64dfcb9efa823ba5d57e40baf4c71"
     end
     on_intel do
       url "https://github.com/pickpocket/oh-my-soup/releases/download/v#{version}/oms-linux-x64",
           using: :nounzip
-      sha256 "b2b654f59d04bbc42dd566f8627b8f3d8127876b9bcdd037cc4f9c54b51a0214"
+      sha256 "a4488ad79b21ba1728e1350ca4a519a85c452f2599f27c4cc15548988cd53625"
     end
   end
 
